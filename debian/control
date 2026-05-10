@@ -1,0 +1,14 @@
+Source: gpsdclient
+Section: python
+Priority: optional
+Maintainer: Thomas Feldmann <mail@tfeldmann.de>
+Build-Depends: debhelper (>= 9), python3, dh-python, python3-setuptools, pybuild-plugin-pyproject
+Standards-Version: 4.5.1
+Homepage: https://github.com/tfeldmann/gpsdclient
+
+Package: python3-gpsdclient
+Architecture: all
+Depends:
+ ${python3:Depends} , ${misc:Depends}
+Provides: ${python3:Provides}
+Description: A simple gpsd client and python library.
