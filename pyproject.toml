@@ -8,7 +8,7 @@ where = ["."]
 [project]
 name = "gpsdclient"
 version = "1.3.2"
-#authors = [{ name="Thomas Feldmann", email="mail@tfeldmann.de" }]
+authors = [{ name="Thomas Feldmann", email="mail@tfeldmann.de" }]
 description = "A simple gpsd client."
 readme = "README.md"
 requires-python = ">=3.6"
